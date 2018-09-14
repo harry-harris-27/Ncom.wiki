@@ -1,4 +1,4 @@
-Note that much of the content of this Wiki has been extrapolated from OxTS' [NCOM Manual]https://oxts.box.com/s/jovnqyj3lkcht2b2159jefzbt950j1n1)
+Note that much of the content of this Wiki has been extrapolated from OxTS' [NCOM Manual](https://oxts.box.com/s/jovnqyj3lkcht2b2159jefzbt950j1n1)
 
 ## What is NCOM?
 NCOM is a data format designed by [OxTS](www.oxts.com) for the efficient communication of navigation measurements and other data. It is a very compact format and only includes core measurements, which makes it particularly suitable for inertial navigation systems. NCOM is utilised in many of our products. 
