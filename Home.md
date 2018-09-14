@@ -1,5 +1,3 @@
-# NCOM.NET Wiki
-
 Note that much of the content of this Wiki has been extrapolated from OxTS' [NCOM Manual]https://oxts.box.com/s/jovnqyj3lkcht2b2159jefzbt950j1n1)
 
 ## What is NCOM?
